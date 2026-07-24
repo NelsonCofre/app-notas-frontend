@@ -1,0 +1,44 @@
+# Node modules  
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Env Files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnp-debug.log*
+
+
+# IDE/editor config
+.vscode/
+.idea/
+
+# System ffilles
+.DS_Store
+Thumbs.db
+
+
+# Dependency locks (si no quieres subir alguno)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+
+# Output de pruebas (si usas testing)
+coverage/
+
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Por si usar Linux/macOS
+*.swp
